@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyundai Nishat</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Navbar Styling */
+        .navbar {
+            background-color: white !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+            padding: 8px 0;
+        }
+
+        .navbar-brand {
+            color: black;
+            font-weight: 700;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            color: #007bff;
+        }
+
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin-left: 30px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #007bff !important;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+        }
+
+        /* Slider Styling */
+        .carousel-item img {
+            height: 700px;
+            object-fit: cover;
+            filter: brightness(100%);
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .carousel-caption h5 {
+            color: #fff;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .carousel-caption p {
+            color: #ddd;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 60px 0;
+        }
+
+        .welcome-section {
+            background: linear-gradient(120deg, #f8f9fa 0%, #e9ecef 100%);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .welcome-section h2 {
+            color: #1a2526;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .welcome-section p {
+            color: #555;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Footer Styling */
+        footer {
+            background: linear-gradient(180deg, #1a2526 0%, #141c1d 100%);
+            color: white;
+            padding: 50px 0;
+        }
+
+        footer h5 {
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+
+        footer a {
+            color: #b0b0b0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+        }
+
+        footer .social-icons a {
+            font-size: 1.7rem;
+            margin-right: 20px;
+            color: #b0b0b0;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-icons a:hover {
+            color: #007bff;
+        }
+
+        footer .copyright {
+            background-color: #141c1d;
+            padding: 15px 0;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand text-bold " href="HYUNDAI">
+
+            </a>
+
+
+     <a href="https://www.hyundai.com" target="_blank">
+        <img src="Logo/logo.avif" alt="Hyundai Logo" width="150">
+      </a>
+
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="findacar.html">Vehicles</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Aftersales.html">After Sales </a></li>
+                    <li class="nav-item"><a class="nav-link" href="press.html">Press Release</a></li>
+                    <li class="nav-item"><a class="nav-link" href="findadealer.html">Find a Dealer</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                                 <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- BEGIN FIND DEALERSHIP SECTION -->
+    <section class="py-6" style="background-color: #f6f3f2;">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-2">Find Your Nearest Dealership</h2>
+            <p class="text-center mb-4">Discover our showroom locations and experience our exceptional service
+                firsthand.</p>
+
+            <!-- City Dropdown -->
+            <div class="mb-4 text-center">
+                <select class="form-select w-60 mx-auto" id="cityFilter">
+                    <option selected disabled>City</option>
+                    <option value="lahore">DG Khan</option>
+                    <option value="lahore">Chakwal</option>
+                    <option value="karachi">Gujrawala</option>
+                    <option value="karachi">Faslabad</option>
+                    <option value="karachi">Gujrat</option>
+                    <option value="karachi">karachi</option>
+                    <option value="karachi">Islamabad</option>
+                    <option value="karachi">Marden</option>
+                    <option value="karachi">Lahore</option>
+                    <option value="karachi">Quetta</option>
+                    <option value="islamabad">Rahim Yar Khan </option>
+                    <option value="multan">Multan</option>
+                    <option value="peshawar">Peshawar</option>
+                    <option value="peshawar">Ranwalpandi</option>
+                    <option value="peshawar">Sargodha</option>
+                    <option value="peshawar">Sialkot</option>
+                    <!-- Add more cities -->
+                </select>
+            </div>
+
+            <!-- Dealership Table -->
+            <div class="table-responsive">
+                <table class="table table-bordered align-middle text-center">
+                    <thead style="background-color: #002c5f; color: white;">
+                        <tr>
+                            <th>#</th>
+                            <th>City</th>
+                            <th>Dealership</th>
+                            <th>Contact No.</th>
+                            <th>Address</th>
+                            <th>Email</th>
+                            <th>WhatsApp</th>
+                            <th>Location</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dealerTable">
+                        <tr data-city="lahore">
+                            <td>1</td>
+                            <td>Islamabad</td>
+                            <td>Hyundai islamabad</td>
+                            <td>051-111-500-200</td>
+                            <td>Plot # 422, 9th Avenue, Sector I-9/3, Islamabad</td>
+                            <td>info@hyundai-islamabad.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+                    </tbody>
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>2</td>
+                            <td>Chakwal</td>
+                            <td>Hyundai Chakwal</td>
+                            <td>0348-4727272</td>
+                            <td>Near PAF Murid Airbase, Talagang Road</td>
+                            <td>customer.relations@hyundaichakwal.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>3</td>
+                            <td>peshawar</td>
+                            <td>Hyundai peshawar</td>
+                            <td>091-2652315</td>
+                            <td>Main G.T. Road, Near Ring Road Bridge, Peshawar</td>
+                            <td>aftersales2@hyundaikpk.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>4</td>
+                            <td>lahore</td>
+                            <td>Hyundai lahore</td>
+                            <td>0345-0052854</td>
+                            <td>Main Jail Road, Lahore.</td>
+                            <td>	customer.relations@hyundailahore.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>5</td>
+                            <td>Hyundai City Store Lahore</td>
+                            <td>Hyundai dealership</td>
+                            <td>042-32592245</td>
+                            <td>Emporium Mall, Abdul Haque Road, Trade Centre Commercial Area Phase - 2, Johar Town, Lahore.</td>
+                            <td>imran.chatha@hyundai-nishat.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>6</td>
+                            <td>Lahore</td>
+                            <td>Hyundai Center</td>
+                            <td>0317-8884025</td>
+                            <td>75A, L Block , Gulberg 3, (Next to Kalma Chowk),Lahore</td>
+                            <td>crm@hyundaicentralsales.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>7</td>
+                            <td>Lahore</td>
+                            <td>Hyundai Perimum</td>
+                            <td>0342-4986324</td>
+                            <td>17 km, Multan Road, Lahore</td>
+                            <td>cr@hyundaipremium.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>8</td>
+                            <td>Lahore</td>
+                            <td>Hyundai Airport</td>
+                            <td>042 111 111 991</td>
+                            <td>Main Airport Road / Ghazi Road (Near Metro), Lahore</td>
+                            <td>customercare@hyundaiairport.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>9</td>
+                            <td>Faslabad</td>
+                            <td>Hyundai D Ground </td>
+                            <td>041 8723751	</td>
+                            <td>2B, Peoples Colony No. 1, D Ground Faisalabad.</td>
+                            <td>customer.relations@hyundai-dground.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>10</td>
+                            <td>Gujrawala</td>
+                            <td>Hyundai Gujrawala</td>
+                            <td>055-3842025	</td>
+                            <td>4-A, Small Industries Estate-1, GT Road, Gujranwala.</td>
+                            <td>cro@hyundaigujranwala.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>11</td>
+                            <td>Gujrat</td>
+                            <td>Hyundai Gujrat</td>
+                            <td>0304-1114567</td>
+                            <td>Adowal, Near Shaheen Chowk, Main Bypass, G.T. Road, Gujrat.</td>
+                            <td>cr@hyundaigujrat.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>12</td>
+                            <td>Multan</td>
+                            <td>Hyundai Oasis</td>
+                            <td>0333-0106057</td>
+                            <td>319-A, Sher Shah, Multan.</td>
+                            <td>cro@hyundaioasis.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>13</td>
+                            <td>Multan</td>
+                            <td>Hyundai Chenab</td>
+                            <td>0309-6660253</td>
+                            <td>Head Muhamamd Wala Road, Opposite Askar 1 Petrol Pump, Near Nasrullah Chowk, Multan.	</td>
+                            <td>info@hyundai-chenab.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>14</td>
+                            <td>DG Khan</td>
+                            <td>Hyundai DG khan</td>
+                            <td>0325-1144777</td>
+                            <td>Opposite Darbar Ameer Shah, Gulberg, Main Multan Road</td>
+                            <td>cr@hyundaidgkhan.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>15</td>
+                            <td>Sialkot</td>
+                            <td>Hyundai Eastern</td>
+                            <td>052-3575091-92</td>
+                            <td>Daska Road DaakWala Stop, Sialkot.</td>
+                            <td>cr@hyundaieastern.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>16</td>
+                            <td>Sargodha</td>
+                            <td>Hyundai Sargodha</td>
+                            <td>+92 48-216-1515</td>
+                            <td>9 KM, Mall Road, Sargodha, Pakistan.</td>
+                            <td>crm@hyundaisargodha.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>17</td>
+                            <td>Rahim yar Khan </td>
+                            <td>Hyundai Rahim yar Khan</td>
+                            <td>068-5901122</td>
+                            <td>Near Gulshan-e-Iqbal, Khanpur Road, Rahim Yar Khan.</td>
+                            <td>info@hyundailhr.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>18</td>
+                            <td>Karachi </td>
+                            <td>Hyundai City Store</td>
+                            <td>92-021-35361464-6</td>
+                            <td>Emerald Tower - G-19, Block-5, Near Do Talwar, Main Clifton Road Karachi.</td>
+                            <td>	customer.relations@hyundaikarachi.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>19</td>
+                            <td>Karachi</td>
+                            <td>Hyundai South</td>
+                            <td>0320-2677923</td>
+                            <td>Plot # 1, Street # 3, Sector-23, Korangi Industrial Area, Karachi.</td>
+                            <td>customercare@hyundai-south.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>20</td>
+                            <td>karachi </td>
+                            <td>Hyundai Shah r Faisal </td>
+                            <td>0319-0027010</td>
+                            <td>Plot No. 15, Banglore Cooperative, Housing Society, Block 7 & 8, KECHS</td>
+                            <td>	customer.relation@hyundai-shf.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>21</td>
+                            <td>Karachi </td>
+                            <td>Hyundai Boulevard</td>
+                            <td>+92 304 111 4468</td>
+                            <td>Plot no Z-2, Sector 2B, Scheme-33, Main Super Highway, Karachi, Pakist</td>
+                            <td>info@hyundaihighway.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>22</td>
+                            <td>Quetta </td>
+                            <td>Hyundai Quetta </td>
+                            <td>0812471823-25</td>
+                            <td>Opposite Tariq Hospital, Sariab Road, Quetta.</td>
+                            <td>info@hyundaiquetta.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>23</td>
+                            <td>Ranwalpandi</td>
+                            <td>Hyundai Metropolitian </td>
+                            <td>051-4919019	</td>
+                            <td>Swan Camp, GT Road, Rawalpindi</td>
+                            <td>cr@hyundai-metropolitan.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+
+
+
+
+
+
+
+                    <tbody id="dealerTable">
+                        <tr data-city="karachi">
+                            <td>24</td>
+                            <td>Marden </td>
+                            <td>Hyundai Marden</td>
+                            <td>0330-3522332</td>
+                            <td>West Ring Road, Mardan</td>
+                            <td>sales@hyundaimardan.com</td>
+                            <td><a href="#"><i class="bi bi-whatsapp text-success"></i></a></td>
+                            <td><a href="#"><i class="bi bi-geo-alt-fill text-primary"></i></a></td>
+                        </tr>
+
+                        <!-- More dealership rows go here -->
+                    </tbody>
+
+                </table>
+            </div>
+        </div>
+    </section>
+    <!-- END FIND DEALERSHIP SECTION -->
+
+
+
+
+
+    <script>
+        document.getElementById("cityFilter").addEventListener("change", function () {
+            const selectedCity = this.value.toLowerCase();
+            const rows = document.querySelectorAll("#dealerTable tr");
+
+            rows.forEach(row => {
+                const rowCity = row.getAttribute("data-city");
+                row.style.display = rowCity === selectedCity ? "" : "none";
+            });
+        });
+    </script>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <!-- Quick Links -->
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="findacar.html">Vehicles</a></li>
+                        <li><a href="Aftersales.html">After Sales</a></li>
+                        <li><a href="">Press Release</a></li>
+                        <li><a href="findacar.html">Find a Dealer</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="about.html">About Us </a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div class="col-md-5">
+                    <h5>Contact Us</h5>
+                    <p>Email: hyundainishat186@gmail.com</p>
+                    <p>Phone: 03192919029</p>
+                    <p>Address: hyundai city Store (CSK) clifton 2 talwar Main Road, Karachi, Pakistan
+                    <p>
+                </div>
+                <!-- Social Media -->
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS and Custom JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

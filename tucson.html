@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyundai Nishat</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Navbar Styling */
+        .navbar {
+            background-color: white !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+            padding: 8px 0;
+        }
+
+        .navbar-brand {
+            color: black;
+            font-weight: 700;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            color: #007bff;
+        }
+
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin-left: 30px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #007bff !important;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+        }
+
+        /* Slider Styling */
+        .carousel-item img {
+            height: 700px;
+            object-fit: cover;
+            filter: brightness(100%);
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .carousel-caption h5 {
+            color: #fff;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .carousel-caption p {
+            color: #ddd;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 60px 0;
+        }
+
+        .welcome-section {
+            background: linear-gradient(120deg, #f8f9fa 0%, #e9ecef 100%);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .welcome-section h2 {
+            color: #1a2526;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .welcome-section p {
+            color: #555;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Footer Styling */
+        footer {
+            background: linear-gradient(180deg, #1a2526 0%, #141c1d 100%);
+            color: white;
+            padding: 50px 0;
+        }
+
+        footer h5 {
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+
+        footer a {
+            color: #b0b0b0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+        }
+
+        footer .social-icons a {
+            font-size: 1.7rem;
+            margin-right: 20px;
+            color: #b0b0b0;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-icons a:hover {
+            color: #007bff;
+        }
+
+        footer .copyright {
+            background-color: #141c1d;
+            padding: 15px 0;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand text-bold " href="HYUNDAI">
+
+            </a>
+
+
+
+            <a href="https://www.hyundai.com" target="_blank">
+                <img src="images/hyundai-logo.svg" alt="Hyundai Logo" width="150">
+            </a>
+
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="findacar.html">Vehicles</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Aftersales.html">After Sales </a></li>
+                    <li class="nav-item"><a class="nav-link" href="#press">Press Release</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dealer">Find a Dealer</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+    <!-- Sonata Section Heading (Black & White Theme) -->
+    <div class="container my-5">
+        <div class="sonata-heading text-center rounded shadow-sm p-5">
+            <h1 class="display-5 fw-bold text-uppercase text-white mb-3">Hyundai Tucson</h1>
+            <p class="lead text-light">Where Elegance Meets Performance</p>
+        </div>
+    </div>
+
+    <!-- Custom Styling -->
+    <style>
+        .sonata-heading {
+            background: linear-gradient(to right, #111111, #2c2c2c);
+            border: 1px solid #333;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sonata-heading::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -60px;
+            width: 200%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.03), transparent 90%);
+            transform: rotate(15deg);
+            z-index: 0;
+            animation: shine 6s infinite linear;
+        }
+
+        .sonata-heading h1,
+        .sonata-heading p {
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes shine {
+            0% {
+                transform: translateX(-100%) rotate(15deg);
+            }
+
+            100% {
+                transform: translateX(100%) rotate(15deg);
+            }
+        }
+    </style>
+
+
+
+
+
+
+
+    <style>
+        .main-img {
+            width: 40%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        .feature-box {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 20px;
+            text-align: center;
+            height: 100%;
+        }
+
+        .color-swatch {
+            width: 80px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            display: inline-block;
+            margin: 10px;
+        }
+    </style>
+
+    <div class="container my-5">
+
+
+        <h2 class="text-center mb-2"></h2>
+        <img src="small banner/NX4_SIDE_TRANSPARENT_512x280.webp" class="main-img mb-1" alt="Elantra Hybrid">
+
+        <!-- Vehicle Information -->
+        <h4 class="section-title">Overview</h4>
+        <p>The Hyundai Tucson is a dynamic and stylish SUV designed for modern lifestyles. With its bold design,
+            advanced safety features, and smart connectivity, Tucson delivers an unmatched driving experience on both
+            urban roads and adventurous terrains.
+        </p>
+
+        <!-- Interior Layout -->
+        <h4 class="section-title">Interior</h4>
+        <div class="row">
+            <div class="col-md-6">
+                <img src="tuson/2 tts.jpg" class="img-fluid rounded" alt="Interior Front">
+            </div>
+            <div class="col-md-6">
+                <img src="tuson/NX4_WEBSITE_HIGHLIGHTS_05_1120x600-min.jpg" class="img-fluid rounded"
+                    alt="Interior Backseat">
+            </div>
+        </div>
+
+        <!-- Color Options -->
+        <h4 class="section-title">Available Colors</h4>
+        <div>
+            <div class="color-swatch" style="background-color: #ffffff;" title="White"></div>
+            <div class="color-swatch" style="background-color: #2c2c2c;" title="Phantom Black"></div>
+            <div class="color-swatch" style="background-color: #3a75c4;" title="Intense Blue"></div>
+            <div class="color-swatch" style="background-color: #8a8a8a;" title="Amazon Gray"></div>
+            <div class="color-swatch" style="background-color: #bfa88f;" title="Fluid Metal"></div>
+        </div>
+
+        <!-- Features -->
+        <h4 class="section-title text-bold ">Key Features</h4>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Smartstream Petrol Engine</h6>
+                    <p>Powerful and refined 2.0L engine offering a smooth and responsive drive.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>10.25-inch Touchscreen Display</h6>
+                    <p>Integrated with navigation, Apple CarPlay & Android Auto for seamless connectivity.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Panoramic Sunroof</h6>
+                    <p>Enhances the premium feel and offers an open, airy cabin experience.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>SmartSense Safety Suite</h6>
+                    <p>Includes Lane Keeping Assist, Forward Collision-Avoidance, and Blind-Spot Detection.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Wireless Charging</h6>
+                    <p>Conveniently charge your smartphone without the clutter of cables.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Digital Instrument Cluster</h6>
+                    <p>Full-color 10.25-inch digital cluster for a modern driving interface.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <!-- Performance Section -->
+    <section class="container py-5">
+        <h2 class="section-title text-center text-dark">Performance</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="tuson/NX4_WEBSITE_INTERIOR_02_1120x600-min.jpg" class="img-fluid rounded" alt="Performance">
+            </div>
+            <div class="col-md-6">
+                <h4>Powerful Versatility, Smooth Drive</h4>
+                <p>The Hyundai Tucson offers a refined balance of power and efficiency. With advanced engine options and
+                    smooth transmission, Tucson is built for city comfort and off-road confidence.</p>
+                <ul>
+                    <li>2.0L Gasoline or 1.6L Turbocharged Engine (varies by market)</li>
+                    <li>6-Speed Automatic / 7-Speed Dual-Clutch Transmission (DCT)</li>
+                    <li>HTRAC All-Wheel Drive System (Available in higher trims)</li>
+                    <li>Drive Modes: Comfort, Eco, Sport, Smart</li>
+                    <li>Top speed up to 200 km/h (approx.)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Specifications Section -->
+    <div class="container my-5 py-4">
+        <h3 class="text-center border-bottom pb-2 fw-bold">Specifications</h3>
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-5 bg-white border rounded p-4 mx-2 shadow-sm">
+                <h5 class="fw-bold">Dimensions</h5>
+                <ul class="mb-0">
+                    <li>Overall Length: 4,630 mm</li>
+                    <li>Overall Width: 1,865 mm</li>
+                    <li>Overall Height: 1,665 mm</li>
+                    <li>Wheelbase: 2,755 mm</li>
+                    <li>Ground Clearance: Approx. 181 mm</li>
+                    <li>Boot Space: 540 Liters</li>
+                    <li>Seating Capacity: 5 Persons</li>
+                </ul>
+            </div>
+            <div class="col-md-5 bg-white border rounded p-4 mx-2 shadow-sm">
+                <h5 class="fw-bold">Features</h5>
+                <ul class="mb-0">
+                    <li>Engine: 2.0L MPI Petrol (or 1.6L Turbo in select trims)</li>
+                    <li>Transmission: 6-Speed Automatic</li>
+                    <li>Drive Type: Front-Wheel Drive (FWD) / All-Wheel Drive (AWD – in top trims)</li>
+                    <li>Infotainment: 10.25-inch Touchscreen with Navigation</li>
+                    <li>Digital Cluster: 10.25-inch Fully Digital Instrument Panel</li>
+                    <li>Climate Control: Dual-Zone Auto Climate Control</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fuel Average Section -->
+    <div class="container my-5 py-4">
+        <h3 class="text-center border-bottom pb-2 fw-bold">Fuel Average</h3>
+        <div class="row align-items-center bg-white rounded shadow-sm p-4">
+            <div class="col-md-6 text-center">
+                <img src="small banner/NX4_SIDE_TRANSPARENT_512x280.webp" alt="Hyundai Sonata N Line"
+                    class="img-fluid rounded">
+            </div>
+            <div class="col-md-6">
+                <h5 class="fw-bold">Efficient Mileage</h5>
+                <ul class="list-unstyled">
+                    <li><strong>Petrol Variant:</strong> Highway: 13/15 km/l </li>
+                    <li><strong>City Mileage:</strong> City: 10/12 km/l</li>
+                    <li><strong>Fuel Tank Capacity:</strong>54 Liters (Approx.)</li>
+                </ul>
+                <small class="text-muted">*Fuel efficiency may vary depending on driving habits, road conditions,
+                    and load.</small>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- Interior Section -->
+    <section class="container py-5 mb-5">
+        <h2 class="section-title text-center text-secondary">Interior</h2>
+        <div class="row align-items-center g-4">
+
+            <!-- Left Side Image -->
+            <div class="col-md-6">
+                <img src="tuson/2 tts.jpg" class="img-fluid rounded-4 shadow" alt="Hyundai Interior">
+            </div>
+
+            <!-- Right Side Text Content -->
+            <div class="col-md-6">
+                <h4 class="mb-3">Interior/ Premium Comfort Meets Modern Tech</h4>
+                <p>The Hyundai Tucson’s interior is crafted to offer luxury, space, and smart technology, delivering a
+                    first-class experience for both driver and passengers.</p>
+
+                <ul class="list-group list-group-flush mb-4">
+                    <li class="list-group-item">✔10.25-inch Digital Instrument Cluster</li>
+                    <li class="list-group-item">✔10.25-inch Touchscreen Infotainment System with Navigation</li>
+                    <li class="list-group-item">✔Dual-Zone Automatic Climate Control</li>
+                    <li class="list-group-item">✔Panoramic Sunroof</li>
+                    <li class="list-group-item">✔Ventilated & Heated Front Seats</li>
+                    <li class="list-group-item">✔Wireless Charging Pad</li>
+                    <li class="list-group-item">✔Premium Leather Upholstery (in top trims)</li>
+                    <li class="list-group-item">✔Spacious Rear Seat Legroom with Recline Feature</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-4" style="background-color: #f8f9fa;">
+        <h2 class="text-center fw-bold mb-5" style="color: #000;">Tucson Hybrid Exterior </h2>
+
+        <div class="row g-4 mb-4">
+            <div class="col-md-6">
+                <img src="tuson/exterior.jpg" alt="Tucson Side View" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <img src="tuson/exterior2.jpg" alt="Tucson Front View" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item bg-white">
+                        <strong>Parametric Jewel Grille:</strong> A striking design with hidden LED DRLs blended into
+                        the grille.
+                    </li>
+                    <li class="list-group-item bg-white">
+                        <strong>LED Headlamps:</strong> Sharp LED lights that enhance road presence and visibility.
+                    </li>
+                    <li class="list-group-item bg-white">
+                        <strong>Sculpted Side Body:</strong> Bold creases and chrome elements that define premium SUV
+                        styling.
+                    </li>
+                    <li class="list-group-item bg-white">
+                        <strong>Diamond-Cut Alloy Wheels:</strong> Adds sporty appeal and enhances ride performance.
+                    </li>
+                    <li class="list-group-item bg-white">
+                        <strong>Signature LED Rear Lights:</strong> Connected light bar for a modern and high-tech look.
+                    </li>
+                    <li class="list-group-item bg-white">
+                        <strong>Panoramic Sunroof:</strong> Large sunroof brings natural light into the cabin.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <!-- Quick Links -->
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="findacar.html">Vehicles</a></li>
+                        <li><a href="Aftersales.html">After Sales</a></li>
+                        <li><a href="press.html">Press Release</a></li>
+                        <li><a href="findacar.html">Find a Dealer</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="about.html">About Us </a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div class="col-md-5">
+                    <h5>Contact Us</h5>
+                    <p>Email: hyundainishat186@gmail.com</p>
+                    <p>Phone: 03192919029</p>
+                    <p>Address: hyundai city Store (CSK) clifton 2 talwar Main Road, Karachi, Pakistan
+                    <p>
+                </div>
+                <!-- Social Media -->
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Bootstrap JS and Custom JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyundai Nishat</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for social media icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Navbar Styling */
+        .navbar {
+            background-color: white !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+            padding: 8px 0;
+        }
+
+        .navbar-brand {
+            color: black;
+            font-weight: 700;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            color: #007bff;
+        }
+
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin-left: 30px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #007bff !important;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+        }
+
+        /* Slider Styling */
+        .carousel-item img {
+            height: 700px;
+            object-fit: cover;
+            filter: brightness(100%);
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .carousel-caption h5 {
+            color: #fff;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .carousel-caption p {
+            color: #ddd;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 60px 0;
+        }
+
+        .welcome-section {
+            background: linear-gradient(120deg, #f8f9fa 0%, #e9ecef 100%);
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .welcome-section h2 {
+            color: #1a2526;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .welcome-section p {
+            color: #555;
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Footer Styling */
+        footer {
+            background: linear-gradient(180deg, #1a2526 0%, #141c1d 100%);
+            color: white;
+            padding: 50px 0;
+        }
+
+        footer h5 {
+            color: #ffffff;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+
+        footer a {
+            color: #b0b0b0;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+        }
+
+        footer .social-icons a {
+            font-size: 1.7rem;
+            margin-right: 20px;
+            color: #b0b0b0;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-icons a:hover {
+            color: #007bff;
+        }
+
+        footer .copyright {
+            background-color: #141c1d;
+            padding: 15px 0;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand text-bold " href="HYUNDAI">
+
+            </a>
+
+            <a href="https://www.hyundai.com" target="_blank">
+                <img src="images/hyundai-logo.svg" alt="Hyundai Logo" width="150">
+            </a>
+
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="findacar.html">Vehicles</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Aftersales.html">After Sales </a></li>
+                    <li class="nav-item"><a class="nav-link" href="press.html">Press Release</a></li>
+                    <li class="nav-item"><a class="nav-link" href="findadealer.html">Find a Dealer</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+    <!-- Sonata Section Heading (Black & White Theme) -->
+    <div class="container my-5">
+        <div class="sonata-heading text-center rounded shadow-sm p-5">
+            <h1 class="display-5 fw-bold text-uppercase text-white mb-3">Hyundai Santa Fee Hybrid</h1>
+            <p class="lead text-light">Where Elegance Meets Performance</p>
+        </div>
+    </div>
+
+    <!-- Custom Styling -->
+    <style>
+        .sonata-heading {
+            background: linear-gradient(to right, #111111, #2c2c2c);
+            border: 1px solid #333;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sonata-heading::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -60px;
+            width: 200%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.03), transparent 90%);
+            transform: rotate(15deg);
+            z-index: 0;
+            animation: shine 6s infinite linear;
+        }
+
+        .sonata-heading h1,
+        .sonata-heading p {
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes shine {
+            0% {
+                transform: translateX(-100%) rotate(15deg);
+            }
+
+            100% {
+                transform: translateX(100%) rotate(15deg);
+            }
+        }
+    </style>
+
+
+
+
+
+
+
+    <style>
+        .main-img {
+            width: 30%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 5px;
+        }
+
+        .feature-box {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 20px;
+            text-align: center;
+            height: 100%;
+        }
+
+        .color-swatch {
+            width: 80px;
+            height: 40px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            display: inline-block;
+            margin: 10px;
+        }
+    </style>
+
+    <div class="container my-5">
+
+
+        <h2 class="text-center mb-2"></h2>
+        <img src="small banner/Santa-Fe-Right-Side-Transparent.webp" class="main-img mb-1" alt="Elantra Hybrid">
+
+        <!-- Vehicle Information -->
+        <h4 class="section-title">Overview</h4>
+        <p>The Hyundai Santa Fe is a premium midsize SUV that blends rugged design, advanced technology, and family
+            comfort into one powerful package. Known for its spacious interior, smooth ride, and impressive safety
+            features, Santa Fe is ideal for long drives, city cruising, and off-road adventures alike. Whether you
+            choose the petrol or hybrid variant, it delivers performance, efficiency, and style in perfect balance.
+        </p>
+
+
+        <!-- Interior Layout -->
+        <h4 class="section-title">Interior</h4>
+        <div class="row">
+            <div class="col-md-6">
+                <img src="santa fee hybrid/Interior-7-1280X650-min.webp" class="img-fluid rounded" alt="Interior Front">
+            </div>
+            <div class="col-md-6">
+                <img src="santa fee hybrid/2tts.webp" class="img-fluid rounded" alt="Interior Backseat">
+            </div>
+        </div>
+
+        <!-- Color Options -->
+        <h4 class="section-title">Available Colors</h4>
+        <div>
+            <div class="color-swatch" style="background-color: #ffffff;" title="White"></div>
+            <div class="color-swatch" style="background-color: #2c2c2c;" title="Phantom Black"></div>
+            <div class="color-swatch" style="background-color:silver;" title="Fluid Metal"></div>
+            <div class="color-swatch" style="background-color:gray;" title="Fluid Metal"></div>
+        </div>
+
+        <!-- Features -->
+        <h4 class="section-title text-bold ">Key Features</h4>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Smart Safety</h6>
+                    <p>Lane assist, blind-spot warning, and auto braking.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>All-Wheel Drive</h6>
+                    <p>Better grip on all road conditions.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Touchscreen Display</h6>
+                    <p>10.25" screen with navigation and smartphone apps.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Digital Cluster</h6>
+                    <p>12.3" screen shows key driving info.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Panoramic Sunroof</h6>
+                    <p>Wide glass roof for more light.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box">
+                    <h6>Power Tailgate</h6>
+                    <p>Opens hands-free when you walk up.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <!-- Performance Section -->
+    <section class="container py-5">
+        <h2 class="section-title text-center text-dark">Performance</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="santa fee hybrid/Terrain-Mode-5-1280x650-min.webp" class="img-fluid rounded"
+                    alt="Performance">
+            </div>
+            <div class="col-md-6">
+                <h4>Powerful and Efficient Drive</h4>
+                <p>The Hyundai Santa Fe Hybrid combines a turbocharged gasoline engine with a powerful electric motor to
+                    deliver a smooth and dynamic driving experience. Whether you're navigating urban traffic or cruising
+                    on highways, its hybrid technology ensures optimal performance and fuel efficiency.</p>
+                <ul>
+                    <li>1.6L Turbocharged GDI Hybrid Engine</li>
+                    <li>Combined Output: 226 hp</li>
+                    <li>6-Speed Automatic Transmission</li>
+                    <li>Available HTRAC All-Wheel Drive</li>
+                    <li>Up to 36 MPG Combined Fuel Economy</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Specifications Section -->
+    <div class="container my-5 py-4">
+        <h3 class="text-center border-bottom pb-2 fw-bold">Specifications</h3>
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-5 bg-white border rounded p-4 mx-2 shadow-sm">
+                <h5 class="fw-bold">Dimensions</h5>
+                <ul class="mb-0">
+                    <li>Overall Length: 4,785 mm</li>
+                    <li>Overall Width: 1,900 mm</li>
+                    <li>Overall Height: 1,710 mm</li>
+                    <li>Wheelbase: 2,765 mm</li>
+                    <li>Ground Clearance: 176 mm</li>
+                    <li>Boot Space: Up to 1,032 liters (with rear seats folded)</li>
+                    <li>Fuel Tank Capacity: 52 liters</li>
+                </ul>
+            </div>
+            <div class="col-md-5 bg-white border rounded p-4 mx-2 shadow-sm">
+                <h5 class="fw-bold">Features</h5>
+                <ul class="mb-0">
+                    <li>Powertrain: 1.6L Turbocharged GDI Hybrid Engine</li>
+                    <li>Combined Power Output: 226 hp</li>
+                    <li>Transmission: 6-speed automatic transmission</li>
+                    <li>Drive Type: Available HTRAC All-Wheel Drive</li>
+                    <li>Fuel Economy: Up to 36 MPG combined</li>
+                    <li>Seating Capacity: 5–7 seats (depending on configuration)</li>
+                    <li>Exterior: LED headlights, bold grille design, 19” alloy wheels</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fuel Average Section -->
+    <div class="container my-5 py-4">
+        <h3 class="text-center border-bottom pb-2 fw-bold">Fuel Average</h3>
+        <div class="row align-items-center bg-white rounded shadow-sm p-4">
+            <div class="col-md-6 text-center">
+                <img src="small banner/Santa-Fe-Right-Side-Transparent.webp" alt="Hyundai Sonata N Line"
+                    class="img-fluid rounded">
+            </div>
+            <div class="col-md-6">
+                <h5 class="fw-bold">Efficient Mileage</h5>
+                <ul class="list-unstyled">
+                    <li><strong>Combined Mileage:</strong>Up to 36 MPG</li>
+                    <li><strong>City Mileage:</strong>Approx. 36 MPG</li>
+                    <li><strong>Highway Mileage:</strong>Approx. 31 MPG</li>
+                    <li><strong>Hybrid Powertrain:</strong>1.6L Turbocharged GDI engine + Electric motor</li>
+                    <li><strong>Fuel Tank Capacity:</strong>52 liters (approx.)</li>
+                </ul>
+                <small class="text-muted">*The Santa Fe Hybrid delivers an impressive balance between performance and
+                    fuel economy.*</small>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!-- Interior Section -->
+    <section class="container py-5 mb-5">
+        <h2 class="section-title text-center text-secondary">Interior</h2>
+        <div class="row align-items-center g-4">
+
+            <!-- Left Side Image -->
+            <div class="col-md-6">
+                <img src="santa fee hybrid/3tts.webp" class="img-fluid rounded-4 shadow" alt="Hyundai Interior">
+            </div>
+
+            <!-- Right Side Text Content -->
+            <div class="col-md-6">
+                <h4 class="mb-3">Premium Comfort Meets Advanced Tech</h4>
+                <p>The interior of the Hyundai Santa Fe Hybrid is designed to deliver a perfect blend of luxury, space,
+                    and innovation. Every element inside is built to enhance your driving experience with top-tier
+                    comfort and modern connectivity.
+                </p>
+
+                <ul class="list-group list-group-flush mb-4">
+                    <li class="list-group-item">✔Floods the cabin with natural light for an open, airy feel.</li>
+                    <li class="list-group-item">✔High-resolution display that shows essential driving data with style
+                        and clarity.</li>
+                    <li class="list-group-item">✔Integrated with navigation, Apple CarPlay, and Android Auto.</li>
+                    <li class="list-group-item">✔Soft-touch seats with high-quality stitching for added luxury.</li>
+                    <li class="list-group-item">✔Creates a relaxing cabin environment with customizable lighting.</li>
+                    <li class="list-group-item">✔Provides year-round comfort in all weather conditions.</li>
+                    <li class="list-group-item">✔Offers greater comfort and space for rear passengers.</li>
+                </ul>
+
+                <!-- Simple Right-Aligned Button with Bottom Margin -->
+                <div class="text-end">
+                    <a href="interior-details.html" class="btn btn-dark">
+                        View Interior Details →
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="container my-5 py-4" style="background-color: #f8f9fa;">
+        <h2 class="text-center fw-bold mb-5" style="color: #000;">Santa Fee Hybrid Exterior </h2>
+
+        <div class="row g-4 mb-4">
+            <div class="col-md-6">
+                <img src="santa fee hybrid/3fft.webp" alt="Tucson Side View" class="img-fluid rounded shadow">
+            </div>
+            <div class="col-md-6">
+                <img src="santa fee hybrid/4fft.webp" alt="Tucson Front View" class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12">
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item bg-white">✔Cascading Front Grille with a wide, aggressive stance</li>
+                    <li class="list-group-item bg-white">✔T-shaped LED Daytime Running Lights (DRLs) for a futuristic
+                        look </li>
+                    <li class="list-group-item bg-white">✔19-inch Alloy Wheels with sporty finish (top variant)</li>
+                    <li class="list-group-item bg-white">✔Sleek Roof Rails for added utility and rugged appeal</li>
+                    <li class="list-group-item bg-white">✔LED Headlamps & Tail Lamps with automatic lighting control
+                    </li>
+                    <li class="list-group-item bg-white">✔Panoramic Sunroof to enhance openness and visibility</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <!-- Quick Links -->
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="findacar.html">Vehicles</a></li>
+                        <li><a href="Aftersales.html">After Sales</a></li>
+                        <li><a href="press.html">Press Release</a></li>
+                        <li><a href="findacar.html">Find a Dealer</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="about.html">About Us </a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info -->
+                <div class="col-md-5">
+                    <h5>Contact Us</h5>
+                    <p>Email: hyundainishat186@gmail.com</p>
+                    <p>Phone: 03192919029</p>
+                    <p>Address: hyundai city Store (CSK) clifton 2 talwar Main Road, Karachi, Pakistan
+                    <p>
+                </div>
+                <!-- Social Media -->
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Bootstrap JS and Custom JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

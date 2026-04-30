@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyundai Nishat</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome for social media icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Navbar Styling */
+    .navbar {
+      background-color: white !important;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+      padding: 8px 0;
+    }
+
+    .navbar-brand {
+      color: black;
+      font-weight: 700;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-brand:hover {
+      color: #007bff;
+    }
+
+    .nav-link {
+      color: #333 !important;
+      font-weight: 500;
+      margin-left: 30px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+      color: #007bff !important;
+      background-color: #f8f9fa;
+      border-radius: 6px;
+    }
+
+    /* Slider Styling */
+    .carousel-item img {
+      height: 700px;
+      object-fit: cover;
+      filter: brightness(100%);
+    }
+
+    .carousel-caption {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 20px;
+    }
+
+    .carousel-caption h5 {
+      color: #fff;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    .carousel-caption p {
+      color: #ddd;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 60px 0;
+    }
+
+    .welcome-section {
+      background: linear-gradient(120deg, #f8f9fa 0%, #e9ecef 100%);
+      text-align: center;
+      padding: 80px 0;
+    }
+
+    .welcome-section h2 {
+      color: #1a2526;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .welcome-section p {
+      color: #555;
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Footer Styling */
+    footer {
+      background: linear-gradient(180deg, #1a2526 0%, #141c1d 100%);
+      color: white;
+      padding: 50px 0;
+    }
+
+    footer h5 {
+      color: #ffffff;
+      margin-bottom: 25px;
+      font-size: 1.3rem;
+    }
+
+    footer a {
+      color: #b0b0b0;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+    }
+
+    footer .social-icons a {
+      font-size: 1.7rem;
+      margin-right: 20px;
+      color: #b0b0b0;
+      transition: color 0.3s ease;
+    }
+
+    footer .social-icons a:hover {
+      color: #007bff;
+    }
+
+    footer .copyright {
+      background-color: #141c1d;
+      padding: 15px 0;
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+      <a class="navbar-brand text-bold " href="HYUNDAI">
+
+      </a>
+
+
+      <a href="https://www.hyundai.com" target="_blank">
+        <img src="images/hyundai-logo.svg" alt="Hyundai Logo" width="150">
+      </a>
+
+
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="findacar.html">Vehicles</a></li>
+          <li class="nav-item"><a class="nav-link" href="Aftersales.html">After Sales </a></li>
+          <li class="nav-item"><a class="nav-link" href="press.html">Press Release</a></li>
+          <li class="nav-item"><a class="nav-link" href="findadealer.html">Find a Dealer</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+  <!-- Sonata Section Heading (Black & White Theme) -->
+  <div class="container my-5">
+    <div class="sonata-heading text-center rounded shadow-sm p-5">
+      <h1 class="display-5 fw-bold text-uppercase text-white mb-3">Hyundai Sonata</h1>
+      <p class="lead text-light">Where Elegance Meets Performance</p>
+    </div>
+  </div>
+
+  <!-- Custom Styling -->
+  <style>
+    .sonata-heading {
+      background: linear-gradient(to right, #111111, #2c2c2c);
+      border: 1px solid #333;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sonata-heading::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -60px;
+      width: 200%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.03), transparent 70%);
+      transform: rotate(15deg);
+      z-index: 0;
+      animation: shine 6s infinite linear;
+    }
+
+    .sonata-heading h1,
+    .sonata-heading p {
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes shine {
+      0% {
+        transform: translateX(-100%) rotate(15deg);
+      }
+
+      100% {
+        transform: translateX(100%) rotate(15deg);
+      }
+    }
+  </style>
+
+
+
+
+  <style>
+    .main-img {
+      width: 40%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .section-title {
+      font-weight: bold;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    .feature-box {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 20px;
+      text-align: center;
+      height: 100%;
+    }
+
+    .color-swatch {
+      width: 80px;
+      height: 40px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      display: inline-block;
+      margin: 10px;
+    }
+  </style>
+
+  <div class="container my-5">
+
+
+    <h2 class="text-center mb-2"></h2>
+    <img src="small banner/Sonata-Side-Transparent.webp" class="main-img mb-1" alt="Elantra Hybrid">
+
+    <!-- Vehicle Information -->
+    <h4 class="section-title">Overview</h4>
+    <p>The Hyundai Sonata is a bold and sophisticated mid-size sedan that blends cutting-edge technology, expressive
+      design, and remarkable performance. Built for drivers who demand style, comfort, and smart features, Sonata offers
+      an elevated driving experience with its sleek silhouette and premium interior.</p>
+
+    <!-- Interior Layout -->
+    <h4 class="section-title">Interior</h4>
+    <div class="row">
+      <div class="col-md-6">
+        <img src="sonata interior/Group-148-10.webp" class="img-fluid rounded" alt="Interior Front">
+      </div>
+      <div class="col-md-6">
+        <img src="sonata interior/Rectangle-54.webp" class="img-fluid rounded" alt="Interior Backseat">
+      </div>
+    </div>
+
+    <!-- Color Options -->
+    <h4 class="section-title">Available Colors</h4>
+    <div>
+      <div class="color-swatch" style="background-color: #ffffff;" title="White"></div>
+      <div class="color-swatch" style="background-color: #2c2c2c;" title="Phantom Black"></div>
+      <div class="color-swatch" style="background-color: #3a75c4;" title="Intense Blue"></div>
+      <div class="color-swatch" style="background-color: #8a8a8a;" title="Amazon Gray"></div>
+      <div class="color-swatch" style="background-color: #bfa88f;" title="Fluid Metal"></div>
+    </div>
+
+
+
+
+
+    <!-- Features -->
+    <h4 class="section-title">Key Features</h4>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h6>Fuel Efficiency</h6>
+          <p>Over 50 MPG combined mileage thanks to hybrid technology</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h6>SmartSense</h6>
+          <p>Advanced safety features like lane keeping assist and blind spot detection.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h6>Touchscreen Display</h6>
+          <p>10.25-inch touchscreen with navigation and smartphone integration.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h6>Wireless Charging</h6>
+          <p>Charge your phone on the go without plugging in.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h6>Heated Seats</h6>
+          <p>Stay warm with front and rear heated seating options.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h6>Digital Cluster</h6>
+          <p>High-resolution digital instrument panel for a modern driving experience.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+
+  <!-- Performance Section -->
+  <section class="container py-5">
+    <h2 class="section-title text-center text-dark">Performance</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="sonata interior/Rectangle-54-5.webp" class="img-fluid rounded" alt="Performance">
+      </div>
+      <div class="col-md-6">
+        <h4>Power Meets Efficiency</h4>
+        <p>Available in petrol and hybrid variants, the engine delivers up to 120hp with impressive fuel economy.
+          Smooth transmission ensures effortless driving experience.</p>
+        <ul>
+          <li>2.5L Smartstream GDI Petrol Engine</li>
+          <li>8-Speed Automatic Transmission</li>
+          <li>Hybrid Variant with Enhanced Fuel Efficiency</li>
+          <li>Top Speed up to 210 km/h</li>
+
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specifications Section -->
+  <div class="container my-5">
+    <h3 class="text-center mb-4 border-bottom pb-2">Specifications</h3>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="border rounded p-4 bg-white shadow-sm h-100">
+          <h5>Dimensions</h5>
+          <ul class="mb-0">
+            <li>Length: 4900 mm</li>
+            <li>Width: 1860 mm</li>
+            <li>Height: 1445 mm</li>
+            <li>Wheelbase: 2840 mm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="border rounded p-4 bg-white shadow-sm h-100">
+          <h5>Features</h5>
+          <ul class="mb-0">
+            <li>Touchscreen Infotainment System</li>
+            <li>Rear Parking Camera</li>
+            <li>Wireless Phone Charging</li>
+            <li>Voice Recognition</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fuel Average Section -->
+  <div class="container my-5">
+    <h3 class="text-center mb-4 border-bottom pb-2">Fuel Average</h3>
+    <div class="row align-items-center bg-white shadow p-4 rounded">
+      <div class="col-md-6 text-center">
+        <img src="small banner/Sonata-Side-Transparent.webp" alt="Hyundai Sonata" class="img-fluid rounded">
+      </div>
+      <div class="col-md-6">
+        <h5 class="fw-bold mb-3">Efficient Mileage</h5>
+        <p><strong>Petrol Variant:</strong> 18–20 km/l (Highway)</p>
+        <p><strong>Hybrid Variant:</strong> 22–25 km/l (Combined)</p>
+        <p><strong>City Mileage:</strong> 15–18 km/l</p>
+        <small class="text-muted">*Fuel efficiency may vary depending on driving style, terrain, and
+          maintenance.</small>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+  <!-- Interior Section -->
+  <section class="container py-5 mb-5">
+    <h2 class="section-title text-center text-secondary">Interior</h2>
+    <div class="row align-items-center g-4">
+
+      <!-- Left Side Image -->
+      <div class="col-md-6">
+        <img src="sonata interior/Group-148-10.webp" class="img-fluid rounded-4 shadow" alt="Hyundai Interior">
+      </div>
+
+      <!-- Right Side Text Content -->
+      <div class="col-md-6">
+        <h4 class="mb-3">Luxury Meets Innovation</h4>
+        <p>
+          Experience a cabin where sophistication meets smart functionality. The Hyundai Sonata offers a first-class
+          interior with cutting-edge features designed to enhance every journey.</p>
+
+        <ul class="list-group list-group-flush mb-4">
+          <li class="list-group-item">✔ Panoramic Sunroof</li>
+          <li class="list-group-item">✔ Premium Nappa Leather Seats</li>
+          <li class="list-group-item">✔ 12.3-inch Digital Instrument Cluster</li>
+          <li class="list-group-item">✔ Ambient Interior Lighting with Custom Colors</li>
+          <li class="list-group-item">✔ Ventilated & Heated Front Seats</li>
+          <li class="list-group-item">✔ Integrated Memory Driver Seat</li>
+        </ul>
+
+        <!-- Simple Right-Aligned Button with Bottom Margin -->
+        <div class="text-end">
+          <a href="interior-details.html" class="btn btn-dark">
+            View Interior Details →
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <!-- Quick Links -->
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="findacar.html">Vehicles</a></li>
+            <li><a href="Aftersales.html">After Sales</a></li>
+            <li><a href="">Press Release</a></li>
+            <li><a href="findacar.html">Find a Dealer</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html">About Us </a></li>
+          </ul>
+        </div>
+        <!-- Contact Info -->
+        <div class="col-md-5">
+          <h5>Contact Us</h5>
+          <p>Email: hyundainishat186@gmail.com</p>
+          <p>Phone: 03192919029</p>
+          <p>Address: hyundai city Store (CSK) clifton 2 talwar Main Road, Karachi, Pakistan
+          <p>
+        </div>
+        <!-- Social Media -->
+        <div class="col-md-3">
+          <h5>Follow Us</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- Bootstrap JS and Custom JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
